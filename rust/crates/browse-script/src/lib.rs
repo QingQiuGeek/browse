@@ -29,7 +29,7 @@ pub const NAME: &str = "execute";
 const DEFAULT_TIMEOUT_MS: u64 = 60_000;
 const STATE_KEY: &str = "browse-script/state";
 const MAX_STATE: usize = 1024 * 1024;
-const MAX_RESULT_CHARS: usize = 100_000;
+const MAX_RESULT_CHARS: usize = 300_000;
 const MAX_IMAGES: usize = 20;
 
 /// A tool's failure the agent can act on (used by the shared files rules).
